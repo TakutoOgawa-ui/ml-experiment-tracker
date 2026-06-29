@@ -1,0 +1,9 @@
+{
+  "id": "exp_001",
+  "name": "baseline_lr0.01",
+  "model": "RandomForest",
+  "params": {"n_estimators": 100, "max_depth": 5},
+  "metrics": {"accuracy": 0.82, "f1": 0.79},
+  "note": "最初の実験",
+  "timestamp": "2026-06-29T10:00:00"
+}

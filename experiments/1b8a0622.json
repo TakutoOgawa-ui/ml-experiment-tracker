@@ -1,0 +1,14 @@
+{
+  "id": "1b8a0622",
+  "name": "lr_tuning",
+  "model": "RandomForest",
+  "params": {
+    "n_estimators": 200
+  },
+  "metrics": {
+    "accuracy": 0.85,
+    "f1": 0.83
+  },
+  "note": "",
+  "timestamp": "2026-06-29T13:43:39.012529"
+}

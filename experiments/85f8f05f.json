@@ -1,0 +1,14 @@
+{
+  "id": "85f8f05f",
+  "name": "baseline",
+  "model": "RandomForest",
+  "params": {
+    "n_estimators": 100
+  },
+  "metrics": {
+    "accuracy": 0.82,
+    "f1": 0.79
+  },
+  "note": "最初の実験",
+  "timestamp": "2026-06-29T13:43:38.968674"
+}
